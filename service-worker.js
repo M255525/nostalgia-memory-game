@@ -1,7 +1,7 @@
 // 加入主畫面用。network-first＋同源快取備援；照片也先存好，樂齡中心網路不穩時才玩得下去。
 importScripts('photos.js');
-const CACHE_NAME = 'nostalgia-memory-game-shell-v2';
-const SHELL_FILES = ['./', './index.html', './app.js', './data.js', './sources.js', './photos.js', './manual.html', './manifest.json', './icons/icon-192.png', './icons/icon-512.png'];
+const CACHE_NAME = 'nostalgia-memory-game-shell-v3';
+const SHELL_FILES = ['./', './index.html', './feedback.js', './app.js', './data.js', './sources.js', './photos.js', './manual.html', './manifest.json', './icons/icon-192.png', './icons/icon-512.png'];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
